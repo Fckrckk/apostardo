@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:40:38.365313Z",
+  "generated_at": "2026-12-15T06:19:52.179065Z",
   "source": "TheSportsDB (API pública v1)",
   "source_url": "https://www.thesportsdb.com/docs/api",
   "provider_key_type": "public",
@@ -12,9 +12,8 @@
       "received": 46,
       "accepted": 46,
       "errors": [
-        "brasil: HTTP 429",
-        "Estadísticas tsdb-2635158: HTTPError",
-        "Estadísticas tsdb-2635157: HTTPError"
+        "Estadísticas tsdb-2649106: HTTPError",
+        "Estadísticas tsdb-2635158: HTTPError"
       ],
       "requests": [
         {
@@ -28,18 +27,6 @@
           "result": "ok",
           "received": 15,
           "accepted": 15
-        },
-        {
-          "league": "Primera División de Chile",
-          "id": "4627",
-          "endpoint": "eventsday.php",
-          "params": {
-            "d": "2026-12-13",
-            "l": "4627"
-          },
-          "result": "ok",
-          "received": 0,
-          "accepted": 0
         },
         {
           "league": "Primera División de Chile",
@@ -66,6 +53,18 @@
           "accepted": 0
         },
         {
+          "league": "Primera División de Chile",
+          "id": "4627",
+          "endpoint": "eventsday.php",
+          "params": {
+            "d": "2026-12-16",
+            "l": "4627"
+          },
+          "result": "ok",
+          "received": 0,
+          "accepted": 0
+        },
+        {
           "league": "Primera División Argentina",
           "id": "4406",
           "endpoint": "eventsseason.php",
@@ -76,18 +75,6 @@
           "result": "ok",
           "received": 15,
           "accepted": 15
-        },
-        {
-          "league": "Primera División Argentina",
-          "id": "4406",
-          "endpoint": "eventsday.php",
-          "params": {
-            "d": "2026-12-13",
-            "l": "4406"
-          },
-          "result": "ok",
-          "received": 0,
-          "accepted": 0
         },
         {
           "league": "Primera División Argentina",
@@ -107,6 +94,18 @@
           "endpoint": "eventsday.php",
           "params": {
             "d": "2026-12-15",
+            "l": "4406"
+          },
+          "result": "ok",
+          "received": 0,
+          "accepted": 0
+        },
+        {
+          "league": "Primera División Argentina",
+          "id": "4406",
+          "endpoint": "eventsday.php",
+          "params": {
+            "d": "2026-12-16",
             "l": "4406"
           },
           "result": "ok",
@@ -130,18 +129,6 @@
           "id": "4351",
           "endpoint": "eventsday.php",
           "params": {
-            "d": "2026-12-13",
-            "l": "4351"
-          },
-          "result": "ok",
-          "received": 0,
-          "accepted": 0
-        },
-        {
-          "league": "Brasileirão Série A",
-          "id": "4351",
-          "endpoint": "eventsday.php",
-          "params": {
             "d": "2026-12-14",
             "l": "4351"
           },
@@ -157,11 +144,24 @@
             "d": "2026-12-15",
             "l": "4351"
           },
-          "result": "error",
-          "error": "HTTP 429"
+          "result": "ok",
+          "received": 0,
+          "accepted": 0
+        },
+        {
+          "league": "Brasileirão Série A",
+          "id": "4351",
+          "endpoint": "eventsday.php",
+          "params": {
+            "d": "2026-12-16",
+            "l": "4351"
+          },
+          "result": "ok",
+          "received": 0,
+          "accepted": 0
         }
       ],
-      "last_attempt": "2026-12-14T06:40:38.365313Z",
+      "last_attempt": "2026-12-15T06:19:52.179065Z",
       "limitations": "API pública devuelve máximo 3 registros por día y 15 por temporada en cada consulta; cobertura incompleta"
     },
     "nba": {
@@ -193,17 +193,6 @@
           "id": "4387",
           "endpoint": "eventsday.php",
           "params": {
-            "d": "2026-12-13",
-            "l": "4387"
-          },
-          "result": "error",
-          "error": "HTTP 429"
-        },
-        {
-          "league": "NBA",
-          "id": "4387",
-          "endpoint": "eventsday.php",
-          "params": {
             "d": "2026-12-14",
             "l": "4387"
           },
@@ -220,9 +209,20 @@
           },
           "result": "error",
           "error": "HTTP 429"
+        },
+        {
+          "league": "NBA",
+          "id": "4387",
+          "endpoint": "eventsday.php",
+          "params": {
+            "d": "2026-12-16",
+            "l": "4387"
+          },
+          "result": "error",
+          "error": "HTTP 429"
         }
       ],
-      "last_attempt": "2026-12-14T06:40:38.365313Z",
+      "last_attempt": "2026-12-15T06:19:52.179065Z",
       "limitations": "API pública devuelve máximo 3 registros por día y 15 por temporada en cada consulta; cobertura incompleta"
     },
     "tennis": {
@@ -254,17 +254,6 @@
           "id": "4464",
           "endpoint": "eventsday.php",
           "params": {
-            "d": "2026-12-13",
-            "l": "4464"
-          },
-          "result": "error",
-          "error": "HTTP 429"
-        },
-        {
-          "league": "ATP World Tour",
-          "id": "4464",
-          "endpoint": "eventsday.php",
-          "params": {
             "d": "2026-12-14",
             "l": "4464"
           },
@@ -281,9 +270,20 @@
           },
           "result": "error",
           "error": "HTTP 429"
+        },
+        {
+          "league": "ATP World Tour",
+          "id": "4464",
+          "endpoint": "eventsday.php",
+          "params": {
+            "d": "2026-12-16",
+            "l": "4464"
+          },
+          "result": "error",
+          "error": "HTTP 429"
         }
       ],
-      "last_attempt": "2026-12-14T06:40:38.365313Z",
+      "last_attempt": "2026-12-15T06:19:52.179065Z",
       "limitations": "API pública devuelve máximo 3 registros por día y 15 por temporada en cada consulta; cobertura incompleta"
     },
     "mma": {
@@ -315,17 +315,6 @@
           "id": "4443",
           "endpoint": "eventsday.php",
           "params": {
-            "d": "2026-12-13",
-            "l": "4443"
-          },
-          "result": "error",
-          "error": "HTTP 429"
-        },
-        {
-          "league": "UFC",
-          "id": "4443",
-          "endpoint": "eventsday.php",
-          "params": {
             "d": "2026-12-14",
             "l": "4443"
           },
@@ -342,16 +331,26 @@
           },
           "result": "error",
           "error": "HTTP 429"
+        },
+        {
+          "league": "UFC",
+          "id": "4443",
+          "endpoint": "eventsday.php",
+          "params": {
+            "d": "2026-12-16",
+            "l": "4443"
+          },
+          "result": "error",
+          "error": "HTTP 429"
         }
       ],
-      "last_attempt": "2026-12-14T06:40:38.365313Z",
+      "last_attempt": "2026-12-15T06:19:52.179065Z",
       "limitations": "API pública devuelve máximo 3 registros por día y 15 por temporada en cada consulta; cobertura incompleta"
     }
   },
   "errors": [
-    "brasil: HTTP 429",
+    "Estadísticas tsdb-2649106: HTTPError",
     "Estadísticas tsdb-2635158: HTTPError",
-    "Estadísticas tsdb-2635157: HTTPError",
     "nba: HTTP 429",
     "nba: HTTP 429",
     "nba: HTTP 429",
